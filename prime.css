@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+
+header {
+    position: sticky;
+    top: 0;
+    justify-content: center;
+    display: flex;
+    z-index: 1;
+}
+
+.main-header {
+    width: 90%;
+    padding: 8px 15px;
+    background-color: rgba(20, 30, 52, 0.70);
+    backdrop-filter: blur(10px) saturate(70%);
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.left-header {
+    display: flex;
+    gap: 40px;
+}
+
+.logo a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    display: flex;
+    padding: 10px;
+}
+
+.navlink {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    hr {
+        height: 20px;
+    }
+
+    ul {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: white;
+        font-weight: 500;
+        font-size: 17px;
+        padding: 10px;
+        text-align: center;
+
+        &&:hover {
+            border-radius: 5px;
+            background-color: white;
+            color: black;
+        }
+    }
+
+    .subicon>a {
+        display: flex;
+        align-items: center;
+        padding: 5px;
+    }
+}
+
+
+.right-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    .material-symbols-outlined {
+        padding: 10px;
+
+        &&:hover {
+            cursor: pointer;
+            border-radius: 50%;
+            background-color: white;
+            color: black;
+        }
+    }
+
+    .userimg>img {
+        padding: 5px;
+
+        &&:hover {
+            cursor: pointer;
+            border-radius: 50%;
+            background-color: white;
+            color: black;
+        }
+    }
+
+    .transpartbox1::after {
+        position: absolute;
+        content: "";
+        height: 15px;
+        width: 50px;
+        top: 45px;
+        left: 0px;
+    }
+
+    button {
+        border: none;
+        border-radius: 10px;
+        background-color: #157bcf;
+        color: white;
+        text-align: center;
+        align-content: center;
+        padding: 10px 15px;
+        cursor: pointer;
+        font-size: 17px;
+
+        &&:hover {
+            background-color: rgb(26, 152, 255);
+        }
+    }
+}
+
+.lang {
+    position: relative;
+
+    .langicon {
+        text-decoration: none;
+        color: white;
+        display: flex;
+        align-items: center;
+        padding-left: 5px;
+
+        .arrow-down {
+            display: block;
+        }
+
+        .arrow-up {
+            display: none;
+        }
+
+        &&:hover {
+            border-radius: 5px;
+            background-color: white;
+            color: black;
+
+            .arrow-down {
+                display: none;
+            }
+
+            .arrow-up {
+                display: block;
+            }
+        }
+    }
+
+    .transpartbox::after {
+        position: absolute;
+        content: "";
+        height: 15px;
+        width: 80px;
+        top: 45px;
+        right: 0px;
+    }
+
+    .submenu {
+        position: absolute;
+        top: 60px;
+        right: -260px;
+        flex-direction: row;
+        display: none;
+        border-radius: 10px;
+    }
+}
+
+.lang:hover .submenu {
+    flex-wrap: nowrap;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+
+.languages {
+    list-style: none;
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.languages li {
+    padding: 5px;
+    margin: 15px 10px;
+    font-family: sans-serif;
+    color: white;
+    display: block;
+    cursor: pointer;
+
+}
+
+.languages li span:hover {
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    padding: 4px 10px;
+
+}
+
+.userimg {
+    position: relative;
+
+    .usersubmenu {
+        position: absolute;
+        top: 60px;
+        left: -30px;
+        display: none;
+        background-color: #222;
+        border-radius: 10px;
+
+        ul {
+            list-style: none;
+            padding: 20px;
+
+            li {
+                padding: 15px 10px;
+                font-size: 17px;
+
+            }
+
+            .subhover:hover {
+                background-color: white;
+                color: black;
+                border-radius: 5px;
+            }
+        }
+    }
+}
+
+.userimg:hover .usersubmenu {
+    display: block;
+    width: 200px;
+}
+
+.container-image1 {
+    background-image: linear-gradient(to right, black 48%, #040404 2%, transparent 53%), url(https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg);
+}
+
+.container-image2 {
+    background-image: linear-gradient(to right, black 50%, transparent 58%), url(https://m.media-amazon.com/images/G/31/AmazonVideo/2021/X-site/MLP/TVOD/TVOD_MLP_Right.jpg);
+}
+
+.container-image1,
+.container-image2 {
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.container1,
+.container2 {
+    color: white;
+    width: 40%;
+    padding: 80px 50px;
+
+    h1 {
+        font-size: 36px;
+        font-weight: 700;
+    }
+
+    p {
+        padding-top: 40px;
+        font-size: 20px;
+        font-weight: 20px;
+    }
+
+    button {
+        text-align: center;
+        color: black;
+        padding: 20px;
+        margin-top: 40px;
+        background-color: white;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 10px;
+        transition: 0.5s;
+        cursor: pointer;
+
+        &&:hover {
+            transform: scale(1.1);
+            background-color: #f1f1f1;
+            color: #4d4d4d;
+            ;
+        }
+    }
+}
+
+.container3 {
+    display: flex;
+    width: 100%;
+    padding-top: 60px;
+    padding-bottom: 110px;
+
+
+    .subscriptions1 {
+        width: 45%;
+        padding-left: 60px;
+        color: white;
+
+        h1 {
+            font-size: 40px;
+            font-weight: 700;
+        }
+
+        p {
+            padding-top: 40px;
+            padding-right: 50px;
+            font-size: 20px;
+            font-weight: 20px;
+        }
+    }
+
+    .subscriptions2 {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        width: 45%;
+        margin-left: 60px;
+        gap: 10px;
+
+        div {
+            height: 150px;
+            width: 220px;
+
+            img {
+                border-radius: 10px;
+                height: 100%;
+                width: 100%;
+            }
+
+            img:hover {
+                box-shadow: 0 1px 1px 0 silver, 0 1px 1px 0 silver;
+            }
+        }
+    }
+}
+
+.footer {
+    background-color: #222222;
+    text-align: center;
+    line-height: 35px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+
+        a {
+            color: #4283dc;
+            text-decoration: none;
+
+        }
+    }
+
+    p {
+        color: #648096;
+    }
+
+}
